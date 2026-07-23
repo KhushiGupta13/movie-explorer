@@ -13,6 +13,10 @@ Users can:
 - Toggle between light and dark modes.
 - View full movie details (language, genre, rating, and summary).
 
+
+## 🔗 Live Demo
+https://movie-explorer-lac-tau.vercel.app/
+
 ## Badges
 
 ![React](https://img.shields.io/badge/Frontend-React-blue)
@@ -120,11 +124,8 @@ Internet connection is required for API fetching.
 Theme preference resets on page reload (local storage not used in this version).
 
 ### ✍️ Author
-* **Khushi Gupta** – IIT Guwahati
+* **Khushi Gupta**
 
 * Email: khushigupta2590@gmail.com
 
 * GitHub: https://github.com/KhushiGupta13
-
-### 📄 License
-This project is created for academic and learning purposes as part of coursework.
